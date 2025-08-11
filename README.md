@@ -16,6 +16,9 @@ This project is aimed at helping farmers and agricultural professionals **detect
 - **Dockerized Deployment**: Easily run anywhere using Docker.
 
 ---
+## Workflow
+![WhatsApp Image 2025-08-07 at 00 12 37_5c34a91d](https://github.com/user-attachments/assets/aed6719a-1ac3-42bd-9b4f-78dee0f61f62)
+
 
 ## 🛠️ Tech Stack
 - **Programming Language**: Python
@@ -94,7 +97,9 @@ docker run -it agrovision
 
 * **Validation Accuracy**: 88.28%
 * **Loss Curve**:
-  *(Insert accuracy/loss graphs here)*
+<img width="707" height="564" alt="image" src="https://github.com/user-attachments/assets/853b314c-cb47-4f70-8fd7-709878a02f72" />
+
+
 
 ---
 
